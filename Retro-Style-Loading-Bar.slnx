@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Retro-Style-Loading-Bar.vcxproj" />
+  <Project Path="Retro-Style-Loading-Bar.vcxproj" Id="e65167a3-a0ff-4982-bea7-5e792c89d678" />
 </Solution>
