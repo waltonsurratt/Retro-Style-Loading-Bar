@@ -45,13 +45,7 @@
     </ResourceCompile>
   </ItemGroup>
   <ItemGroup>
-    <Image Include="small.ico">
-      <Filter>Resource Files</Filter>
-    </Image>
     <Image Include="Retro-Style-Loading-Bar.ico">
-      <Filter>Resource Files</Filter>
-    </Image>
-    <Image Include="..\..\..\Downloads\main.ico">
       <Filter>Resource Files</Filter>
     </Image>
   </ItemGroup>

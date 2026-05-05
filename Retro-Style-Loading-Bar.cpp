@@ -1,6 +1,6 @@
 // Developer: Walton Surratt
 // Date: 2026-04-21
-// Copyright © 2026 Wacky Walt
+// Copyright © 2026 Walton Surratt. All rights reserved.
 // Description: This demonstrates a retro-style loading bar built using only the Win32 API and GDI for rendering. It is fast, efficient, and easy to add in to a custom downloader.
 
 // Retro-Style-Loading-Bar.cpp : Defines the entry point for the application.
